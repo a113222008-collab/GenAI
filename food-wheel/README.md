@@ -21,21 +21,25 @@
 | `app.py` | 全部程式 |
 | `restaurants.csv` | 店家資料（目前為虛構範例） |
 | `requirements.txt` | 套件版本 |
-| `.streamlit/secrets.toml.example` | 金鑰設定範本 |
+| `.env.example` | 金鑰設定範本 |
 | `SPEC.md`、`期末驗收表.md`、`AI使用紀錄.md` | 規格、驗收、AI 使用說明 |
 
 ## 使用方式
 本機執行：
 1. `pip install -r requirements.txt`
-2. 把 `.streamlit/secrets.toml.example` 複製成 `.streamlit/secrets.toml` 並填入金鑰
+2. 把 `.env.example` 複製成 `.env` 並填入金鑰
 3. `streamlit run app.py`
 
-部署：推到 GitHub，在 Streamlit Community Cloud 選 `app.py`，於 Secrets 貼上相同內容。
+部署：推到 GitHub，在 Streamlit Community Cloud 選 `app.py`，於 Secrets 填入（格式要有引號）：
+```toml
+OPENAI_API_KEY = "你的金鑰"
+OPENAI_MODEL = "gpt-6-luna"
+```
 
 操作：輸入條件 → 按「篩選店家」→ 按「轉！」。
 
 ## 模擬模式
-關閉畫面上的「啟用 OpenAI API」後，改用簡單規則篩選，不需金鑰、不花費用。只認得「數字＋元／塊」、「數字＋分」、類別名稱、拉麵與不吃辣等固定說法，僅供測試畫面與流程。有設定金鑰時預設開啟。
+取消勾選「啟用 OpenAI API」後，改用簡單規則篩選，不需金鑰、不花費用。只認得「數字＋元／塊」、「數字＋分」、類別名稱、拉麵與不吃辣等固定說法，僅供測試畫面與流程。有設定金鑰時預設開啟。
 
 ## 限制
 - 店家資料手動整理，不含即時營業時間
@@ -49,4 +53,4 @@
 每題估 2 次呼叫、輸入約 2,000 與輸出約 600 token，約 US$0.0005；500 題約 US$0.25。token 數為估計值，請用後台實際用量修正。
 
 ## 金鑰安全
-金鑰只放在本機 `secrets.toml` 與 Cloud 的 Secrets，不推上 GitHub。報告結束後移除 Cloud 上的金鑰或關閉 App。
+金鑰只放在本機 `.env` 與 Cloud 的 Secrets，不推上 GitHub。clone 後請在專案根目錄執行一次 `git config core.hooksPath .githooks`，可擋下含金鑰檔案的 commit。報告結束後移除 Cloud 上的金鑰或關閉 App。

@@ -8,10 +8,12 @@ from pathlib import Path
 
 import pandas as pd
 import streamlit as st
+from dotenv import load_dotenv
 from openai import OpenAI
 
 MAX_ASKS = 10
 CSV_PATH = Path(__file__).parent / "restaurants.csv"
+load_dotenv(Path(__file__).parent / ".env")
 COLORS = ["#ffd166", "#ef8354", "#8ecae6", "#b5d99c", "#f4a6b8", "#cdb4db"]
 
 st.set_page_config(page_title="外食決策轉盤", page_icon="🍜")
@@ -185,7 +187,7 @@ state.setdefault("angle", 0.0)
 st.title("今天吃什麼？")
 st.caption("說出你的條件，篩出候選店家，再讓轉盤決定。")
 
-use_api = st.toggle(
+use_api = st.checkbox(
     "啟用 OpenAI API",
     value=bool(secret("OPENAI_API_KEY")),
     help="關閉時用簡單規則模擬，不花費用，但看不懂口語說法。",
@@ -202,7 +204,7 @@ if sent and question.strip():
     if state.asks >= MAX_ASKS:
         st.warning("已達提問上限。轉盤仍可使用。")
     elif use_api and not secret("OPENAI_API_KEY"):
-        st.error("尚未設定 OPENAI_API_KEY，請到 Secrets 設定。")
+        st.error("尚未設定 OPENAI_API_KEY，請設定 .env（本機）或 Secrets（雲端）。")
     else:
         state.asks += 1
         try:

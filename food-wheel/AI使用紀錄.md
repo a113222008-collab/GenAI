@@ -12,3 +12,4 @@
 | 2026-12-25 | Claude | 完善專案資料 | 整理 SPEC、README；起草驗收表與本紀錄；新增 `.gitignore`、金鑰範本；修改 `app.py` 兩處（見 SPEC 第 9 節） | （待填） |
 | 2026-12-25 | Claude | 加上可勾選是否啟用 API 的功能 | 新增勾選框與模擬模式，更新 SPEC、README、驗收表 | （待填） |
 | 2026-12-25 | Claude | 本機金鑰改用 .env，防止誤傳 | 修改 `app.py`、`requirements.txt`；新增 `.gitignore`、`.env.example`、pre-commit 檢查 | （待填） |
+| 2026-12-26 | Claude | 資料維持示範資料，直接修改文件 | 更新 SPEC 第 4、6、9 節與本紀錄 | （待填） |

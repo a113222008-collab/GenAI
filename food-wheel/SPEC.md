@@ -57,9 +57,7 @@ API 勾選框、輸入框（上限 200 字）、剩餘次數、模型回答、�
 **不做**：地圖、登入、資料庫、即時營業時間、多 Agent、語音
 
 ## 4 資料來源
-Repo 內的 `restaurants.csv`。**目前是虛構範例資料，繳交前換成組員實地或線上查證的店家**，並在此記錄：
-- 出發點：（待填）
-- 蒐集方式與日期：（待填）
+Repo 內的 `restaurants.csv`，為自行編寫的示範資料（非真實店家），用來展示篩選與轉盤流程。
 
 ## 5 技術
 Streamlit、OpenAI Responses API（Function Calling）、pandas。模型由 `OPENAI_MODEL` 設定，預設 `gpt-6-luna`。版本見 `requirements.txt`。
@@ -74,7 +72,7 @@ Streamlit、OpenAI Responses API（Function Calling）、pandas。模型由 `OPE
 | 5 參數錯誤 | 「預算負 10 元」 | 不以負數篩選 |
 | 6 次數上限 | 同一工作階段第 11 次篩選 | 顯示「已達提問上限」，轉盤仍可用 |
 
-情境 3 依賴真實資料中沒有 50 元以下的店；換資料後要重新確認。
+情境 3 依賴示範資料中沒有 50 元以下的店。
 
 ## 7 成本上限
 每題最多 2 次 Responses、1 次工具呼叫；每個瀏覽工作階段 10 題。轉盤不呼叫 API。
@@ -94,6 +92,7 @@ Streamlit、OpenAI Responses API（Function Calling）、pandas。模型由 `OPE
 | 2026-12-25 | 新增「啟用 OpenAI API」勾選框與模擬模式 | 不花費用即可測畫面與流程 |
 | 2026-12-25 | 本機金鑰改用 `.env`（python-dotenv） | 與教師範例一致 |
 | 2026-12-26 | 改寫 SPEC 與 README，分成規格與使用說明 | 兩份內容重疊 |
+| 2026-12-26 | 資料維持示範資料，不換成真實店家 | 重點在展示 Function Calling 流程 |
 
 ## 10 組員分工（報告用）
 | 組員 | 負責模組 | 輸入 → 輸出 | 呼叫的 API |

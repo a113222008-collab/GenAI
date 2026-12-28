@@ -98,7 +98,7 @@ Streamlit、OpenAI Responses API（Function Calling）、pandas。模型由 `OPE
 ## 10 組員分工（報告用）
 | 組員 | 負責模組 | 輸入 → 輸出 | 呼叫的 API |
 |---|---|---|---|
-| 陳愷翊 | 工具定義與參數檢查（`TOOL`、`check_args`、`search`） | 參數 → 店家清單 | 無 |
-| 陳愷翊 | 模型流程（`ask`） | 問題 → 回答與清單 | OpenAI Responses |
+| 周沛妤 | 工具定義與參數檢查（`TOOL`、`check_args`、`search`） | 參數 → 店家清單 | 無 |
+| 周采瑩 | 模型流程（`ask`） | 問題 → 回答與清單 | OpenAI Responses |
 | 莊叡駿 | 轉盤與畫面（`wheel`、介面） | 清單 → 抽中結果 | 無 |
 | 周沛妤 | 部署、資料、驗收 | CSV、Secrets → 雲端網址 | 無 |

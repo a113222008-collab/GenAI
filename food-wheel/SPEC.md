@@ -76,6 +76,7 @@ Streamlit、OpenAI Responses API（Function Calling）、pandas。模型由 `OPE
 
 ## 7 成本上限
 每題最多 2 次 Responses、1 次工具呼叫；每個瀏覽工作階段 10 題。轉盤不呼叫 API。
+API 呼叫失敗時，SDK 可能自動重試，實際請求數可能略高於上述上限。
 
 ## 8 給 AI 的規則
 - 金鑰只從 Secrets 或環境變數（本機用 `.env`）讀取

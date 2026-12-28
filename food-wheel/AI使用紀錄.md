@@ -3,7 +3,7 @@
 ## 一、初版開發
 | 日期 | 工具 | 給的指令 | AI 做了什麼 | 我們檢查或修改了什麼 |
 |---|---|---|---|---|
-| 2026-12-25 | Claude| 未保留紀錄 | 初稿包含 `app.py`、`SPEC.md`、`README.md`、`requirements.txt`、`restaurants.csv`（commit d8775b6） | 初版階段的檢查內容未保留紀錄；後續檢查與修改見第二節 |
+| 2026-12-25 | Claude| 依說明書做一個走 Function Calling 路線的外食決策轉盤，包含規格、程式和繳交文件 | 初稿包含 `app.py`、`SPEC.md`、`README.md`、`requirements.txt`、`restaurants.csv`（commit d8775b6） | 初版階段的檢查內容未保留紀錄；後續檢查與修改見第二節 |
 
 ## 二、文件整理、檢查與修改
 | 日期 | 工具 | 給的指令 | AI 做了什麼 | 我們檢查或修改了什麼 |

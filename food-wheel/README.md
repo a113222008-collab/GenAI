@@ -2,7 +2,7 @@
 
 不知道吃什麼？打一句「100 元以內、不吃辣」，App 幫你篩出店家，再用轉盤抽一家。
 
-- 雲端 App：（待填）
+- 雲端 App：https://foodwheel1111.streamlit.app/
 - GitHub Repo：https://github.com/a113222008-collab/GenAI
 
 ## 功能

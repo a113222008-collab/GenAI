@@ -43,7 +43,7 @@ TOOL = {
     "parameters": {
         "type": "object",
         "properties": {
-            "max_price": {"type": ["integer", "null"], "description": "每人預算上限（元），50到2000"},
+            "max_price": {"type": ["integer", "null"], "description": "每人預算上限（元），50到2000。只有使用者明確說出金額時才填；「很窮」「便宜」等沒有數字的說法一律填 null"},
             "max_walk": {"type": ["integer", "null"], "description": "步行分鐘上限，1到60"},
             "category": {"type": ["string", "null"], "enum": CATEGORIES + [None]},
             "exclude_spicy": {"type": "boolean", "description": "不吃辣時為 true"},
@@ -58,6 +58,7 @@ SYSTEM = (
     "使用者要找餐廳時呼叫 search_restaurants；打招呼或範圍外的問題直接簡短回答，不呼叫工具。"
     "只能依工具結果描述店家，不得編造店名、價格或營業時間。清單沒有的條件要說明無法篩選。"
     "拿到結果後用兩句話說明篩了什麼、有幾家候選，不要替使用者選。"
+    "使用者沒有說出金額時，不得自行設定預算。"
 )
 
 

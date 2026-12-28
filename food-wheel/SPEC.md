@@ -93,6 +93,7 @@ Streamlit、OpenAI Responses API（Function Calling）、pandas。模型由 `OPE
 | 2026-12-25 | 本機金鑰改用 `.env`（python-dotenv） | 與教師範例一致 |
 | 2026-12-26 | 改寫 SPEC 與 README，分成規格與使用說明 | 兩份內容重疊 |
 | 2026-12-26 | 資料維持示範資料，不換成真實店家 | 重點在展示 Function Calling 流程 |
+| 2026-12-28 | `max_price` 參數說明與 `SYSTEM` 提示加入「沒有說出金額時不得自行設定預算」 | 驗收第 2 題初測時模型自行加上「100 元以內」 |
 
 ## 10 組員分工（報告用）
 | 組員 | 負責模組 | 輸入 → 輸出 | 呼叫的 API |
